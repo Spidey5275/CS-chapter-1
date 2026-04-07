@@ -1,0 +1,520 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Python Chapter Explorer</title>
+  <meta
+    name="description"
+    content="An animated interactive website to learn the Introduction to Python chapter with concept cards, visual explanations, and a quiz."
+  >
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Syne:wght@600;700;800&display=swap"
+    rel="stylesheet"
+  >
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="aurora aurora-one" aria-hidden="true"></div>
+  <div class="aurora aurora-two" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <a class="brand" href="#home">
+      <span class="brand-mark">Py</span>
+      <span class="brand-copy">Chapter Explorer</span>
+    </a>
+
+    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <nav id="site-nav" class="site-nav" aria-label="Primary navigation">
+      <a href="#journey">Journey</a>
+      <a href="#lab">Concept Lab</a>
+      <a href="#tokens">Tokens</a>
+      <a href="#practice">Practice</a>
+      <a href="#revision-video">Revision Reel</a>
+      <a href="#quiz">Quiz</a>
+    </nav>
+  </header>
+
+  <main class="page-shell">
+    <section class="creator-banner reveal" aria-label="Site credit">
+      <p>DESIGNED AND DEVELOPED BY SHOURYA GUPTA</p>
+    </section>
+
+    <section class="hero section" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow reveal">Introduction To Python</p>
+        <h1 class="reveal">From human ideas to computer instructions.</h1>
+        <p class="lead reveal">
+          This interactive chapter site turns your PDF into a vivid learning trail. You will explore what a
+          programming language is, how Python talks to computers, what tokens and data types mean, how expressions
+          become statements, and how input, output, type conversion, comments, and debugging fit together.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a class="button button-primary" href="#journey">Start Learning</a>
+          <a class="button button-secondary" href="#quiz">Take The Quiz</a>
+        </div>
+
+        <div class="hero-stats reveal">
+          <article>
+            <strong>9 Core Ideas</strong>
+            <span>distilled from the chapter outline recovered from your PDF</span>
+          </article>
+          <article>
+            <strong>Interactive Visuals</strong>
+            <span>designed to help the concepts stay memorable</span>
+          </article>
+          <article>
+            <strong>Instant Quiz Feedback</strong>
+            <span>to quickly check what you understood</span>
+          </article>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" aria-hidden="true">
+        <div class="signal signal-one"></div>
+        <div class="signal signal-two"></div>
+        <div class="signal signal-three"></div>
+
+        <div class="translator">
+          <div class="translator-node idea-node">
+            <span>Idea</span>
+            <strong>Solve a problem</strong>
+          </div>
+          <div class="translator-arrow"></div>
+          <div class="translator-node python-node">
+            <span>Python</span>
+            <strong>Readable instructions</strong>
+          </div>
+          <div class="translator-arrow"></div>
+          <div class="translator-node machine-node">
+            <span>Machine</span>
+            <strong>0s and 1s</strong>
+          </div>
+        </div>
+
+        <div class="code-rain">
+          <span>print()</span>
+          <span>input()</span>
+          <span>int</span>
+          <span># comment</span>
+          <span>debug</span>
+          <span>value</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="progress-strip reveal" aria-label="Chapter concepts">
+      <p>Programming language</p>
+      <p>Interpreter</p>
+      <p>Tokens</p>
+      <p>Data types</p>
+      <p>Operators</p>
+      <p>Expressions</p>
+      <p>Input / Output</p>
+      <p>Type conversion</p>
+      <p>Debugging</p>
+    </section>
+
+    <section class="section journey-section" id="journey">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Learning Journey</p>
+        <h2>The chapter in one flowing storyline.</h2>
+      </div>
+
+      <div class="journey-grid">
+        <article class="journey-card reveal accent-gold">
+          <span class="step-tag">01</span>
+          <h3>Why programming languages exist</h3>
+          <p>
+            Computers naturally understand machine language, but humans do not think in long strings of 0s and 1s.
+            Programming languages bridge that gap and let us express solutions clearly.
+          </p>
+        </article>
+
+        <article class="journey-card reveal accent-cyan">
+          <span class="step-tag">02</span>
+          <h3>Why Python feels friendly</h3>
+          <p>
+            Python is a high-level language, which means the syntax is more human-readable. That makes it a strong
+            first language for learning logic and problem-solving.
+          </p>
+        </article>
+
+        <article class="journey-card reveal accent-rose">
+          <span class="step-tag">03</span>
+          <h3>How Python gets executed</h3>
+          <p>
+            The chapter introduces the idea that Python uses an interpreter. Instead of translating everything in one
+            giant pass, the interpreter processes instructions so the computer can act on them.
+          </p>
+        </article>
+
+        <article class="journey-card reveal accent-lime">
+          <span class="step-tag">04</span>
+          <h3>How code is built</h3>
+          <p>
+            Python programs are made of tokens like identifiers, keywords, literals, and operators. These small pieces
+            combine to form expressions and statements.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section lab-section" id="lab">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Concept Lab</p>
+        <h2>Tap a concept to see it come alive.</h2>
+      </div>
+
+      <div class="lab-layout">
+        <div class="concept-switcher reveal" role="tablist" aria-label="Concept explorer">
+          <button class="concept-tab is-active" type="button" data-concept="language" role="tab" aria-selected="true">Language</button>
+          <button class="concept-tab" type="button" data-concept="interpreter" role="tab" aria-selected="false">Interpreter</button>
+          <button class="concept-tab" type="button" data-concept="tokens" role="tab" aria-selected="false">Tokens</button>
+          <button class="concept-tab" type="button" data-concept="expressions" role="tab" aria-selected="false">Expressions</button>
+          <button class="concept-tab" type="button" data-concept="io" role="tab" aria-selected="false">Input / Output</button>
+          <button class="concept-tab" type="button" data-concept="debugging" role="tab" aria-selected="false">Debugging</button>
+        </div>
+
+        <article class="concept-display reveal">
+          <p class="concept-kicker" id="concept-kicker">Bridge between humans and machines</p>
+          <h3 id="concept-title">Programming language</h3>
+          <p id="concept-description">
+            A programming language is the way we write ordered instructions for a computer. It lets us express logic
+            in a form humans can manage and computers can eventually execute.
+          </p>
+
+          <div class="concept-example" id="concept-example">
+            <span>Memory Hook</span>
+            <strong>Idea -> Python code -> computer action</strong>
+          </div>
+
+          <div class="concept-visual" id="concept-visual" aria-hidden="true">
+            <div class="visual-pill">Human thought</div>
+            <div class="visual-pulse"></div>
+            <div class="visual-pill">Executable instruction</div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section tokens-section" id="tokens">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Code Building Blocks</p>
+        <h2>Think of tokens as the atoms of Python.</h2>
+      </div>
+
+      <div class="token-grid">
+        <article class="token-card reveal">
+          <h3>Identifiers</h3>
+          <p>Names we give to variables, functions, or other program elements, such as <code>score</code> or <code>student_name</code>.</p>
+        </article>
+        <article class="token-card reveal">
+          <h3>Keywords</h3>
+          <p>Reserved words with special meanings, such as <code>if</code>, <code>for</code>, <code>True</code>, and <code>class</code>.</p>
+        </article>
+        <article class="token-card reveal">
+          <h3>Literals</h3>
+          <p>Fixed values written directly in the code, such as <code>10</code>, <code>3.14</code>, <code>"Hello"</code>, and <code>False</code>.</p>
+        </article>
+        <article class="token-card reveal">
+          <h3>Operators</h3>
+          <p>Symbols that perform actions on values, such as <code>+</code>, <code>-</code>, <code>*</code>, <code>/</code>, and <code>=</code>.</p>
+        </article>
+      </div>
+
+      <div class="formula-panel reveal">
+        <div>
+          <p class="eyebrow small-eyebrow">Mini Example</p>
+          <h3><code>total = marks + bonus</code></h3>
+        </div>
+        <div class="formula-chips">
+          <span>identifier</span>
+          <span>operator</span>
+          <span>identifier</span>
+          <span>operator</span>
+          <span>identifier</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section practice-section" id="practice">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Practice Arena</p>
+        <h2>Three ideas students usually confuse, made simple.</h2>
+      </div>
+
+      <div class="practice-grid">
+        <article class="practice-card reveal">
+          <h3>Expression vs Statement</h3>
+          <p>
+            An expression produces a value, like <code>5 + 3</code>. A statement performs an action, like
+            <code>total = 5 + 3</code>.
+          </p>
+        </article>
+
+        <article class="practice-card reveal">
+          <h3>Input vs Output</h3>
+          <p>
+            <code>input()</code> collects data from the user. <code>print()</code> shows information back to the user.
+          </p>
+        </article>
+
+        <article class="practice-card reveal">
+          <h3>Implicit vs Explicit Conversion</h3>
+          <p>
+            Type conversion changes one data type into another. Sometimes Python does it automatically, and sometimes
+            you do it deliberately with functions like <code>int()</code> or <code>float()</code>.
+          </p>
+        </article>
+      </div>
+
+      <div class="story-panel reveal">
+        <div class="story-track">
+          <div class="story-stage">User types <strong>42</strong></div>
+          <div class="story-arrow"></div>
+          <div class="story-stage">Python reads it as <strong>text</strong></div>
+          <div class="story-arrow"></div>
+          <div class="story-stage">Use <strong>int()</strong> to treat it as a number</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section insight-section">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Remember This</p>
+        <h2>Comments and debugging are not side topics. They help you think clearly.</h2>
+      </div>
+
+      <div class="insight-layout">
+        <article class="insight-card reveal">
+          <h3>Comments</h3>
+          <p>
+            Comments explain code for humans. Python ignores them during execution, but they make your intention easier
+            to understand later.
+          </p>
+          <pre><code># calculate the final total
+total = price + tax</code></pre>
+        </article>
+
+        <article class="insight-card reveal">
+          <h3>Debugging</h3>
+          <p>
+            Debugging means finding and fixing errors. If code does not run or gives the wrong result, debugging helps
+            you investigate the cause step by step.
+          </p>
+          <ul class="debug-list">
+            <li>Check spelling of identifiers.</li>
+            <li>Check brackets, quotes, and indentation.</li>
+            <li>Check the data type you are working with.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section revision-section" id="revision-video">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Quick Revision Video</p>
+        <h2>A fast recap reel for the whole chapter.</h2>
+      </div>
+
+      <div class="revision-layout">
+        <article class="revision-player reveal">
+          <div class="revision-screen">
+            <div class="revision-glow" aria-hidden="true"></div>
+            <p class="revision-scene-tag" id="revision-scene-tag">Scene 1</p>
+            <h3 id="revision-title">Programming languages help humans instruct computers.</h3>
+            <p id="revision-copy">
+              Humans think in ideas and steps. Computers understand machine-level instructions, so Python acts as the readable bridge.
+            </p>
+            <div class="revision-visual" id="revision-visual" aria-hidden="true">
+              <span>Idea</span>
+              <span>Python</span>
+              <span>Action</span>
+            </div>
+          </div>
+
+          <div class="revision-controls">
+            <button class="button button-primary" type="button" id="play-revision">Play Reel</button>
+            <button class="button button-secondary" type="button" id="pause-revision">Pause</button>
+            <button class="button button-secondary" type="button" id="reset-revision">Restart</button>
+          </div>
+
+          <div class="revision-progress" aria-hidden="true">
+            <div class="revision-progress-bar" id="revision-progress-bar"></div>
+          </div>
+        </article>
+
+        <aside class="revision-sidebar reveal">
+          <h3>What this reel covers</h3>
+          <ul class="revision-points">
+            <li>Why Python is easier than machine language</li>
+            <li>How the interpreter helps execute code</li>
+            <li>What tokens, expressions, and statements do</li>
+            <li>How input, output, conversion, comments, and debugging connect</li>
+          </ul>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section quiz-section" id="quiz">
+      <div class="section-heading reveal">
+        <p class="eyebrow">Deep Quiz</p>
+        <h2>Test your chapter understanding thoroughly.</h2>
+      </div>
+
+      <form class="quiz-card reveal" id="quiz-form">
+        <div class="quiz-intro">
+          <p>
+            This quiz goes beyond recall. It checks concepts, examples, distinctions, and common mistakes from the chapter.
+          </p>
+        </div>
+
+        <div class="quiz-question">
+          <p>1. Why do we use high-level languages like Python?</p>
+          <label><input type="radio" name="q1" value="a"> Because computers cannot run machine language</label>
+          <label><input type="radio" name="q1" value="b"> Because they are easier for humans to read and write</label>
+          <label><input type="radio" name="q1" value="c"> Because they remove the need for instructions</label>
+        </div>
+
+        <div class="quiz-question">
+          <p>2. Which one is an identifier?</p>
+          <label><input type="radio" name="q2" value="a"> <code>for</code></label>
+          <label><input type="radio" name="q2" value="b"> <code>25</code></label>
+          <label><input type="radio" name="q2" value="c"> <code>student_marks</code></label>
+        </div>
+
+        <div class="quiz-question">
+          <p>3. Which function is commonly used to display output in Python?</p>
+          <label><input type="radio" name="q3" value="a"> <code>print()</code></label>
+          <label><input type="radio" name="q3" value="b"> <code>input()</code></label>
+          <label><input type="radio" name="q3" value="c"> <code>type()</code></label>
+        </div>
+
+        <div class="quiz-question">
+          <p>4. What does <code>int("7")</code> do?</p>
+          <label><input type="radio" name="q4" value="a"> Converts text into an integer</label>
+          <label><input type="radio" name="q4" value="b"> Turns a number into a string</label>
+          <label><input type="radio" name="q4" value="c"> Adds quotation marks</label>
+        </div>
+
+        <div class="quiz-question">
+          <p>5. Which option best describes debugging?</p>
+          <label><input type="radio" name="q5" value="a"> Writing only comments</label>
+          <label><input type="radio" name="q5" value="b"> Finding and fixing errors in a program</label>
+          <label><input type="radio" name="q5" value="c"> Giving names to variables</label>
+        </div>
+
+        <div class="quiz-question">
+          <p>6. In <code>sum = a + b</code>, which part is the expression?</p>
+          <label><input type="radio" name="q6" value="a"> <code>sum =</code></label>
+          <label><input type="radio" name="q6" value="b"> <code>a + b</code></label>
+          <label><input type="radio" name="q6" value="c"> The whole line can never be a statement</label>
+        </div>
+
+        <div class="quiz-question">
+          <p>7. Which option best describes machine language?</p>
+          <label><input type="radio" name="q7" value="a"> The human-friendly form of code used in textbooks</label>
+          <label><input type="radio" name="q7" value="b"> The language of 0s and 1s understood directly by computers</label>
+          <label><input type="radio" name="q7" value="c"> A way to write comments in Python</label>
+        </div>
+
+        <div class="quiz-question">
+          <p>8. What is the main job of an interpreter in Python?</p>
+          <label><input type="radio" name="q8" value="a"> To draw graphics on the screen</label>
+          <label><input type="radio" name="q8" value="b"> To translate Python instructions so the computer can execute them</label>
+          <label><input type="radio" name="q8" value="c"> To rename identifiers automatically</label>
+        </div>
+
+        <div class="quiz-question">
+          <p>9. Which of the following is a keyword?</p>
+          <label><input type="radio" name="q9" value="a"> <code>while</code></label>
+          <label><input type="radio" name="q9" value="b"> <code>student1</code></label>
+          <label><input type="radio" name="q9" value="c"> <code>average_marks</code></label>
+        </div>
+
+        <div class="quiz-question">
+          <p>10. Which of the following is a literal?</p>
+          <label><input type="radio" name="q10" value="a"> <code>result</code></label>
+          <label><input type="radio" name="q10" value="b"> <code>"Python"</code></label>
+          <label><input type="radio" name="q10" value="c"> <code>sum_total</code></label>
+        </div>
+
+        <div class="quiz-question">
+          <p>11. In the statement <code>marks = 95</code>, what is <code>=</code>?</p>
+          <label><input type="radio" name="q11" value="a"> An operator</label>
+          <label><input type="radio" name="q11" value="b"> An identifier</label>
+          <label><input type="radio" name="q11" value="c"> A comment</label>
+        </div>
+
+        <div class="quiz-question">
+          <p>12. Which line is an output statement?</p>
+          <label><input type="radio" name="q12" value="a"> <code>name = input("Enter name: ")</code></label>
+          <label><input type="radio" name="q12" value="b"> <code>print("Welcome")</code></label>
+          <label><input type="radio" name="q12" value="c"> <code>age = 14</code></label>
+        </div>
+
+        <div class="quiz-question">
+          <p>13. Why is type conversion often needed after <code>input()</code>?</p>
+          <label><input type="radio" name="q13" value="a"> Because input always returns a string-like text value</label>
+          <label><input type="radio" name="q13" value="b"> Because input always returns a floating-point value</label>
+          <label><input type="radio" name="q13" value="c"> Because input returns machine language</label>
+        </div>
+
+        <div class="quiz-question">
+          <p>14. Which option is the best example of explicit type conversion?</p>
+          <label><input type="radio" name="q14" value="a"> Python automatically mixing an integer and a float</label>
+          <label><input type="radio" name="q14" value="b"> Writing <code>float(5)</code> yourself</label>
+          <label><input type="radio" name="q14" value="c"> Using a variable name like <code>number</code></label>
+        </div>
+
+        <div class="quiz-question">
+          <p>15. Which of these lines contains a comment?</p>
+          <label><input type="radio" name="q15" value="a"> <code># store the user's age</code></label>
+          <label><input type="radio" name="q15" value="b"> <code>age = 15</code></label>
+          <label><input type="radio" name="q15" value="c"> <code>print(age)</code></label>
+        </div>
+
+        <div class="quiz-question">
+          <p>16. What is debugging mainly about?</p>
+          <label><input type="radio" name="q16" value="a"> Making the page colorful</label>
+          <label><input type="radio" name="q16" value="b"> Searching for and correcting errors</label>
+          <label><input type="radio" name="q16" value="c"> Giving names to all literals</label>
+        </div>
+
+        <div class="quiz-question">
+          <p>17. Which pair is matched correctly?</p>
+          <label><input type="radio" name="q17" value="a"> Expression -> performs no evaluation at all</label>
+          <label><input type="radio" name="q17" value="b"> Statement -> can perform an action such as assignment</label>
+          <label><input type="radio" name="q17" value="c"> Comment -> is executed before the program starts</label>
+        </div>
+
+        <div class="quiz-question">
+          <p>18. Which debugging check is most sensible if a program crashes because of a missing quote?</p>
+          <label><input type="radio" name="q18" value="a"> Check syntax symbols like quotes and brackets</label>
+          <label><input type="radio" name="q18" value="b"> Rename every variable in the file</label>
+          <label><input type="radio" name="q18" value="c"> Delete all comments first</label>
+        </div>
+
+        <div class="quiz-actions">
+          <button class="button button-primary" type="submit">Check My Score</button>
+          <button class="button button-secondary" type="button" id="reset-quiz">Reset</button>
+        </div>
+
+        <div class="quiz-result" id="quiz-result" aria-live="polite"></div>
+        <div class="quiz-breakdown" id="quiz-breakdown"></div>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
